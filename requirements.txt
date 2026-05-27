@@ -1,0 +1,2 @@
+# Nenhuma dependência externa necessária
+   # Python 3.7+ padrão
